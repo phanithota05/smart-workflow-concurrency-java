@@ -1,0 +1,9 @@
+<workflow>
+    <task id="t1" name="Load XML Data" duration="1500" priority="HIGH" />
+    <task id="t2" name="Process XML Data" duration="2500" priority="MEDIUM">
+        <dependency>t1</dependency>
+    </task>
+    <task id="t3" name="Save to DB" duration="1000" priority="LOW">
+        <dependency>t2</dependency>
+    </task>
+</workflow>
